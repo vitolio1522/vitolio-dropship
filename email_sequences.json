@@ -1,0 +1,72 @@
+{
+  "p1": [
+    {
+      "subject": "Welcome \u2014 Your Percussion Massage Gun \u2014 Pro Recovery awaits",
+      "body": "Hi {first_name}, thanks for checking out Percussion Massage Gun \u2014 Pro Recovery. It's designed to Deep muscle relief, quiet motor, long battery life. Use code WELCOME10 for 10% off."
+    },
+    {
+      "subject": "How to get the most from your Percussion Massage Gun \u2014 Pro Recovery",
+      "body": "Quick tips: use daily, maintain battery, pair with our accessory kits. See tutorial linked."
+    },
+    {
+      "subject": "Limited Offer on Percussion Massage Gun \u2014 Pro Recovery",
+      "body": "Last chance: sale ending soon. Don't miss free shipping + returns."
+    }
+  ],
+  "p2": [
+    {
+      "subject": "Welcome \u2014 Your Premium Resistance Bands Set awaits",
+      "body": "Hi {first_name}, thanks for checking out Premium Resistance Bands Set. It's designed to 5 levels of resistance, carry bag included. Use code WELCOME10 for 10% off."
+    },
+    {
+      "subject": "How to get the most from your Premium Resistance Bands Set",
+      "body": "Quick tips: use daily, maintain battery, pair with our accessory kits. See tutorial linked."
+    },
+    {
+      "subject": "Limited Offer on Premium Resistance Bands Set",
+      "body": "Last chance: sale ending soon. Don't miss free shipping + returns."
+    }
+  ],
+  "p3": [
+    {
+      "subject": "Welcome \u2014 Your LED Therapy Face Mask awaits",
+      "body": "Hi {first_name}, thanks for checking out LED Therapy Face Mask. It's designed to Red/Blue/NIR for anti-aging & acne. Use code WELCOME10 for 10% off."
+    },
+    {
+      "subject": "How to get the most from your LED Therapy Face Mask",
+      "body": "Quick tips: use daily, maintain battery, pair with our accessory kits. See tutorial linked."
+    },
+    {
+      "subject": "Limited Offer on LED Therapy Face Mask",
+      "body": "Last chance: sale ending soon. Don't miss free shipping + returns."
+    }
+  ],
+  "p4": [
+    {
+      "subject": "Welcome \u2014 Your Jade Facial Roller & Gua Sha Set awaits",
+      "body": "Hi {first_name}, thanks for checking out Jade Facial Roller & Gua Sha Set. It's designed to Boost circulation and de-puff naturally. Use code WELCOME10 for 10% off."
+    },
+    {
+      "subject": "How to get the most from your Jade Facial Roller & Gua Sha Set",
+      "body": "Quick tips: use daily, maintain battery, pair with our accessory kits. See tutorial linked."
+    },
+    {
+      "subject": "Limited Offer on Jade Facial Roller & Gua Sha Set",
+      "body": "Last chance: sale ending soon. Don't miss free shipping + returns."
+    }
+  ],
+  "p5": [
+    {
+      "subject": "Welcome \u2014 Your Vegan Collagen Booster Serum (30ml) awaits",
+      "body": "Hi {first_name}, thanks for checking out Vegan Collagen Booster Serum (30ml). It's designed to Daily skin repair & hydration. Use code WELCOME10 for 10% off."
+    },
+    {
+      "subject": "How to get the most from your Vegan Collagen Booster Serum (30ml)",
+      "body": "Quick tips: use daily, maintain battery, pair with our accessory kits. See tutorial linked."
+    },
+    {
+      "subject": "Limited Offer on Vegan Collagen Booster Serum (30ml)",
+      "body": "Last chance: sale ending soon. Don't miss free shipping + returns."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+[
+  {
+    "id": "p1",
+    "title": "Percussion Massage Gun \u2014 Pro Recovery",
+    "tagline": "Deep muscle relief, quiet motor, long battery life",
+    "price": 129.99,
+    "image": "https://via.placeholder.com/800x500?text=Massage+Gun",
+    "supplier_sku": "CJ-PERC-01",
+    "supplier": "CJdropshipping"
+  },
+  {
+    "id": "p2",
+    "title": "Premium Resistance Bands Set",
+    "tagline": "5 levels of resistance, carry bag included",
+    "price": 29.99,
+    "image": "https://via.placeholder.com/800x500?text=Resistance+Bands",
+    "supplier_sku": "SP-RB-05",
+    "supplier": "Spocket"
+  },
+  {
+    "id": "p3",
+    "title": "LED Therapy Face Mask",
+    "tagline": "Red/Blue/NIR for anti-aging & acne",
+    "price": 89.99,
+    "image": "https://via.placeholder.com/800x500?text=LED+Face+Mask",
+    "supplier_sku": "AE-LED-03",
+    "supplier": "AliExpress"
+  },
+  {
+    "id": "p4",
+    "title": "Jade Facial Roller & Gua Sha Set",
+    "tagline": "Boost circulation and de-puff naturally",
+    "price": 19.99,
+    "image": "https://via.placeholder.com/800x500?text=Jade+Roller",
+    "supplier_sku": "AE-JADE-02",
+    "supplier": "AliExpress"
+  },
+  {
+    "id": "p5",
+    "title": "Vegan Collagen Booster Serum (30ml)",
+    "tagline": "Daily skin repair & hydration",
+    "price": 24.99,
+    "image": "https://via.placeholder.com/800x500?text=Collagen+Serum",
+    "supplier_sku": "SP-SER-01",
+    "supplier": "Spocket"
+  }
+]
